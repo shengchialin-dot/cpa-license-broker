@@ -73,24 +73,6 @@
       "file": "templates/tpl_1769580710.json"
     },
     {
-      "id": "tpl_1769580710_user_backup_f97e032a",
-      "name": "凌越1",
-      "mode": "header_map",
-      "file_type": "xlsx",
-      "sheet": "建炫114年分類帳",
-      "updated_at": "2026-08-24 14:48:20",
-      "file": "templates/tpl_1769580710_user_backup_f97e032a.json"
-    },
-    {
-      "id": "tpl_1769580710_user_backup_f97e032a__official_c101f982",
-      "name": "凌越1（使用者修改備份）（官方新版 2026-08-19 09:16:44）",
-      "mode": "sectioned_ledger",
-      "file_type": "xlsx",
-      "sheet": "總帳",
-      "updated_at": "2026-08-24 15:36:30",
-      "file": "templates/tpl_1769580710_user_backup_f97e032a__official_c101f982.json"
-    },
-    {
       "id": "tpl_1780995165",
       "name": "分段分類帳1",
       "mode": "sectioned_ledger",
@@ -136,15 +118,6 @@
       "file": "templates/tpl_1780298305.json"
     },
     {
-      "id": "tpl_1780298305_user_backup_43d37020",
-      "name": "宏普集團依案別",
-      "mode": "sectioned_ledger",
-      "file_type": "xlsx",
-      "sheet": "Sheet1",
-      "updated_at": "2026-06-15 11:26:51",
-      "file": "templates/tpl_1780298305_user_backup_43d37020.json"
-    },
-    {
       "id": "tpl_1765953124",
       "name": "巨匠",
       "mode": "paged_ledger",
@@ -170,15 +143,6 @@
       "sheet": "",
       "updated_at": "2025-12-30 15:04:34",
       "file": "templates/tpl_1765951248.json"
-    },
-    {
-      "id": "tpl_1765951248_user_backup_c45a804c",
-      "name": "揚智（使用者備份）",
-      "mode": "header_map",
-      "file_type": "xlsx",
-      "sheet": "分類帳",
-      "updated_at": "2026-06-11 09:48:53",
-      "file": "templates/tpl_1765951248_user_backup_c45a804c.json"
     },
     {
       "id": "tpl_1765875425",
@@ -262,15 +226,6 @@
       "file": "templates/tpl_1780293271.json"
     },
     {
-      "id": "tpl_1765850363_user_backup_15221950",
-      "name": "正航（使用者備份）",
-      "mode": "sectioned_ledger",
-      "file_type": "xlsx",
-      "sheet": "Page 1",
-      "updated_at": "2026-06-09 10:26:07",
-      "file": "templates/tpl_1765850363_user_backup_15221950.json"
-    },
-    {
       "id": "tpl_1787555610092",
       "name": "皇輝",
       "mode": "sectioned_ledger",
@@ -296,15 +251,6 @@
       "sheet": "ACDTLPC1652025",
       "updated_at": "2026-06-10 16:30:32",
       "file": "templates/tpl_1781077504.json"
-    },
-    {
-      "id": "tpl_1781077504_user_backup_e3e2b966",
-      "name": "金額單一欄位，借貸區分（使用者修改備份）",
-      "mode": "header_map",
-      "file_type": "xlsx",
-      "sheet": "ACDTLPC1652025",
-      "updated_at": "2026-06-16 10:21:42",
-      "file": "templates/tpl_1781077504_user_backup_e3e2b966.json"
     },
     {
       "id": "tpl_1780287452",
@@ -359,6 +305,132 @@
       "sheet": "第 1 頁",
       "updated_at": "2026-08-19 09:06:39",
       "file": "templates/tpl_1787101568.json"
+    },
+    {
+      "id": "jiacheng_date_number_sections",
+      "name": "佳城總分類帳（日期號碼同欄）",
+      "mode": "sectioned_ledger",
+      "file_type": "xlsx",
+      "sheet": "總分類帳",
+      "updated_at": "2026-11-17 14:41:25",
+      "file": "templates/jiacheng_date_number_sections.json"
+    },
+    {
+      "id": "tpl_1769580710_user_backup_f97e032a__official_c101f982",
+      "name": "凌越1（使用者修改備份）（官方新版 2026-08-19 09:16:44）",
+      "mode": "sectioned_ledger",
+      "file_type": "xlsx",
+      "sheet": "總帳",
+      "updated_at": "2026-09-17 10:43:11",
+      "file": "templates/tpl_1769580710_user_backup_f97e032a__official_c101f982.json"
+    },
+    {
+      "id": "tpl_1769580710_user_backup_f97e032a__official_c041dec0",
+      "name": "凌越1（官方新版 2026-08-24 14:48:20）",
+      "mode": "header_map",
+      "file_type": "xlsx",
+      "sheet": "建炫114年分類帳",
+      "updated_at": "2026-11-17 14:41:02",
+      "file": "templates/tpl_1769580710_user_backup_f97e032a__official_c041dec0.json"
+    },
+    {
+      "id": "tpl_1769580710_user_backup_f97e032a",
+      "name": "凌越2",
+      "mode": "sectioned_ledger",
+      "file_type": "xlsx",
+      "sheet": "工作表1",
+      "updated_at": "2026-09-17 14:21:42",
+      "file": "templates/tpl_1769580710_user_backup_f97e032a.json"
+    },
+    {
+      "id": "tpl_1780298305_user_backup_43d37020",
+      "name": "宏普集團依案別",
+      "mode": "sectioned_ledger",
+      "file_type": "xlsx",
+      "sheet": "Sheet1",
+      "updated_at": "2026-06-15 11:26:51",
+      "file": "templates/tpl_1780298305_user_backup_43d37020.json"
+    },
+    {
+      "id": "tpl_1765953124_user_backup_a23aeb66",
+      "name": "巨匠（使用者修改備份）",
+      "mode": "paged_ledger",
+      "file_type": "xlsx",
+      "sheet": "Sheet1",
+      "updated_at": "2026-08-28 10:26:50",
+      "file": "templates/tpl_1765953124_user_backup_a23aeb66.json"
+    },
+    {
+      "id": "tpl_1765951248_user_backup_c45a804c",
+      "name": "揚智（使用者備份）",
+      "mode": "header_map",
+      "file_type": "xlsx",
+      "sheet": "分類帳",
+      "updated_at": "2026-06-11 09:48:53",
+      "file": "templates/tpl_1765951248_user_backup_c45a804c.json"
+    },
+    {
+      "id": "tpl_1794893448406432200",
+      "name": "普拉",
+      "mode": "sectioned_ledger",
+      "file_type": "xlsx",
+      "sheet": "明細帳",
+      "updated_at": "2026-11-17 13:42:47",
+      "file": "templates/tpl_1794893448406432200.json"
+    },
+    {
+      "id": "tpl_1787627154970",
+      "name": "會計師補助幫師2",
+      "mode": "sectioned_ledger",
+      "file_type": "xlsx",
+      "sheet": "43899102_分類帳_1150825_101752",
+      "updated_at": "2026-08-25 11:06:29",
+      "file": "templates/tpl_1787627154970.json"
+    },
+    {
+      "id": "tpl_1787624345368",
+      "name": "會計師補助幫手1",
+      "mode": "sectioned_ledger",
+      "file_type": "xlsx",
+      "sheet": "94181264_分類帳_1150821_173238",
+      "updated_at": "2026-08-25 10:20:49",
+      "file": "templates/tpl_1787624345368.json"
+    },
+    {
+      "id": "tpl_1765850363_user_backup_15221950",
+      "name": "正航（使用者備份）",
+      "mode": "sectioned_ledger",
+      "file_type": "xlsx",
+      "sheet": "Page 1",
+      "updated_at": "2026-06-09 10:26:07",
+      "file": "templates/tpl_1765850363_user_backup_15221950.json"
+    },
+    {
+      "id": "tpl_1781077504_user_backup_e3e2b966",
+      "name": "金額單一欄位，借貸區分（使用者修改備份）",
+      "mode": "header_map",
+      "file_type": "xlsx",
+      "sheet": "ACDTLPC1652025",
+      "updated_at": "2026-06-16 10:21:42",
+      "file": "templates/tpl_1781077504_user_backup_e3e2b966.json"
+    },
+    {
+      "id": "tpl_1796282545694121900",
+      "name": "高益",
+      "mode": "sectioned_ledger",
+      "file_type": "xlsx",
+      "sheet": "工作表1",
+      "updated_at": "2026-12-03 15:26:16",
+      "file": "templates/tpl_1796282545694121900.json"
+    },
+    {
+      "id": "tpl_1793581466544723800",
+      "name": "鼎新-貝",
+      "mode": "header_map",
+      "file_type": "xlsx",
+      "sheet": "ACTR092026102800002520261028000",
+      "updated_at": "2026-11-02 09:09:23",
+      "file": "templates/tpl_1793581466544723800.json"
     }
   ]
 }

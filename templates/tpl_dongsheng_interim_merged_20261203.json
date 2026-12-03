@@ -1,0 +1,156 @@
+{
+  "id": "tpl_dongsheng_interim_merged_20261203",
+  "name": "東生",
+  "template_origin": "user",
+  "file_type": "xlsx",
+  "sheet": "費用.收入分類帳",
+  "source_sheets": [
+    "費用.收入分類帳",
+    "在建費費明細表",
+    "在建材料.外包.人工"
+  ],
+  "header_row": 5,
+  "data_start_row": 6,
+  "mode": "sectioned_ledger",
+  "columns": {
+    "date": "A",
+    "vno": "B",
+    "summary": "F",
+    "case": "C",
+    "debit": "G",
+    "credit": "H"
+  },
+  "amount_mode": "double",
+  "date_mode": "direct",
+  "date_year": "115",
+  "stop_when_blank_rows": 0,
+  "merge_summary_continuation": true,
+  "auto_fill_continuation": {
+    "enabled": false
+  },
+  "skip_if_contains": [
+    "期初",
+    "前期",
+    "當期餘額",
+    "合計",
+    "小計"
+  ],
+  "wenzhong_marker_enabled": true,
+  "wenzhong_marker_col": "A",
+  "wenzhong_marker_text": "(",
+  "wenzhong_code_col": "B",
+  "wenzhong_name_col": "D",
+  "wenzhong_account_regex": "^\\(\\s*(\\d+)\\s+([^\\)]+?)\\s*\\)$",
+  "signature": {
+    "sheet_name": "費用.收入分類帳",
+    "header_row": 5,
+    "headers": [
+      "傳票日",
+      "傳票號",
+      "部門名稱",
+      "廠商代號",
+      "廠商名稱",
+      "摘要",
+      "借方金額",
+      "貸方金額",
+      "餘額"
+    ],
+    "column_count": 9
+  },
+  "notes": "選擇此模板並勾選同檔多工作表合併；自動讀取三張明細表，各表使用自己的科目及金額設定。",
+  "sheet_templates": {
+    "費用.收入分類帳": {},
+    "在建費費明細表": {
+      "header_row": 7,
+      "data_start_row": 8,
+      "columns": {
+        "date": "A",
+        "vno": "B",
+        "summary": "F",
+        "case": "D",
+        "amount": "G"
+      },
+      "amount_mode": "single_debit",
+      "wenzhong_marker_text": "(工料:",
+      "wenzhong_account_regex": "^\\(工料:\\s*(\\d+)\\s+(.+?)\\s+單位:.*\\)$",
+      "signature": {
+        "sheet_name": "在建費費明細表",
+        "header_row": 7,
+        "headers": [
+          "傳票日",
+          "傳票號",
+          "序",
+          "部門",
+          "廠商",
+          "傳票摘要",
+          "金額"
+        ],
+        "column_count": 7
+      }
+    },
+    "在建材料.外包.人工": {
+      "signature": {
+        "sheet_name": "在建材料.外包.人工",
+        "header_row": 5,
+        "headers": [
+          "傳票日",
+          "傳票號",
+          "部門名稱",
+          "廠商代號",
+          "廠商名稱",
+          "摘要",
+          "借方金額",
+          "貸方金額",
+          "餘額"
+        ],
+        "column_count": 9
+      }
+    }
+  },
+  "updated_at": "2026-12-03 16:29:28",
+  "dc_debit_values": [
+    "1",
+    "借",
+    "借方",
+    "D",
+    "DR"
+  ],
+  "dc_credit_values": [
+    "2",
+    "貸",
+    "貸方",
+    "C",
+    "CR"
+  ],
+  "account_infer": {
+    "enabled": false,
+    "trigger_keyword": "期初",
+    "trigger_position": "prev_row",
+    "search_up_rows": 6,
+    "trigger_col": "",
+    "account_regex": "\\(\\s*(\\d{3,10})\\s+([^\\)]+?)\\s*\\)"
+  },
+  "row_filter": {
+    "enabled": false,
+    "column": "",
+    "operator": "!=",
+    "values": [
+      "0"
+    ],
+    "action": "keep"
+  },
+  "date_month_col": "",
+  "date_day_col": "",
+  "date_year_from_filename": false,
+  "date_source_col": "",
+  "date_regex": "",
+  "accname_row_offset": 0,
+  "accname_pair_window_rows": 2,
+  "accname_cols": "",
+  "account_name_suffix": {
+    "enabled": false,
+    "only_account_names": [],
+    "suffix_cols": [],
+    "separator": "-"
+  }
+}
